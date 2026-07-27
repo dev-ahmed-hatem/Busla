@@ -2,7 +2,7 @@
   "name": "busla",
   "private": true,
   "version": "0.1.0",
-  "description": "BUSLA — school-bus fleet operations & real-time tracking platform (monorepo root)",
+  "description": "BUSLA \u2014 school-bus fleet operations & real-time tracking platform (monorepo root)",
   "packageManager": "npm@10.9.2",
   "workspaces": [
     "apps/web",
@@ -12,8 +12,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "turbo run dev",
-    "build": "turbo run build",
+    "dev": "node init && turbo run dev",
+    "build": "node init && turbo run build",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",

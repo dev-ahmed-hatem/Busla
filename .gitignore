@@ -14,7 +14,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
-.env
 *.sqlite3
 .mypy_cache/
 .pytest_cache/
@@ -34,8 +33,6 @@ mediafiles/
 pubspec.lock
 
 # --- Env / secrets ---
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -48,7 +45,6 @@ service-account*.json
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/*
 !.vscode/extensions.json
 
 # --- Generated (kept in-repo, but ignore transient) ---
@@ -66,3 +62,4 @@ contracts/.cache/
 
 # ui screens
 design/
+config.bat
